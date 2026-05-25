@@ -1,0 +1,4 @@
+services:
+  - type: web
+    name: seblak-prasmanan
+    env: docker
